@@ -1,0 +1,26 @@
+{
+  "name": "apexfetch-agent-tools",
+  "displayName": "ApexFetch Agent Tools",
+  "version": "1.0.0",
+  "description": "Cross-platform Paid Ads Intelligence (Meta EU DSA, Google Ads Transparency, LinkedIn Ad Library), live DNS MX/SPF-verified B2B website email enrichment, and YouTube transcripts & viral outliers through Apify's Hosted MCP server — pay-per-event, $0 charged on misses.",
+  "author": {
+    "name": "ApexFetch Studio",
+    "url": "https://github.com/bryanphandhy"
+  },
+  "homepage": "https://apify.com/apexfetch",
+  "repository": "https://github.com/bryanphandhy/apexfetch-agent-tools",
+  "license": "MIT",
+  "keywords": [
+    "apify",
+    "mcp",
+    "facebook-ads",
+    "meta-ad-library",
+    "google-ads-transparency",
+    "linkedin-ad-library",
+    "b2b-leads",
+    "email-scraper",
+    "youtube-transcript",
+    "competitive-intelligence"
+  ],
+  "mcpServers": "./.mcp.json"
+}

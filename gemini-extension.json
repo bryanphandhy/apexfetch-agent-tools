@@ -1,0 +1,21 @@
+{
+  "name": "apexfetch-agent-tools",
+  "version": "1.0.0",
+  "description": "Cross-platform Paid Ads Intelligence (Meta EU DSA, Google Ads Transparency, LinkedIn Ad Library), MX-verified B2B website email enrichment, and YouTube transcripts & viral outliers through Apify's Hosted MCP server — pay-per-event, $0 on misses.",
+  "mcpServers": {
+    "apexfetch-apify": {
+      "httpUrl": "https://mcp.apify.com/?tools=fetch-actor-details,apexfetch/youtube-fast-transcripts-intel,apexfetch/meta-ad-library-winning-ads-scraper,apexfetch/b2b-website-leads-contact-enricher,apexfetch/google-ads-transparency-scraper,apexfetch/linkedin-ad-library-scraper",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "description": "Create one in Apify Console under Settings -> API & Integrations ($5/mo free tier included).",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

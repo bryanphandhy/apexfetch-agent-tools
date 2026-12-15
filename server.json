@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bryanphandhy/apexfetch-agent-tools",
+  "title": "ApexFetch Studio Actors on Apify MCP",
+  "description": "Pinned Apify Hosted MCP suite for Meta/Google/LinkedIn Ad Intelligence, MX-verified B2B website email scraping, and YouTube transcripts & viral outliers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bryanphandhy.github.io/apexfetch-studio/",
+  "repository": {
+    "url": "https://github.com/bryanphandhy/apexfetch-agent-tools",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,apexfetch/youtube-fast-transcripts-intel,apexfetch/meta-ad-library-winning-ads-scraper,apexfetch/b2b-website-leads-contact-enricher,apexfetch/google-ads-transparency-scraper,apexfetch/linkedin-ad-library-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token as 'Bearer <token>' (Apify Console -> Settings -> API & Integrations)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

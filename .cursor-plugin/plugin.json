@@ -1,0 +1,43 @@
+{
+  "name": "apexfetch-agent-tools",
+  "version": "1.0.0",
+  "description": "Cross-platform Paid Ads Intelligence (Meta EU DSA, Google Ads Transparency, LinkedIn Ad Library), live DNS MX/SPF-verified B2B website email enrichment, and YouTube transcripts & viral outliers through Apify's Hosted MCP server — pay-per-event, $0 charged on misses.",
+  "author": {
+    "name": "ApexFetch Studio"
+  },
+  "homepage": "https://apify.com/apexfetch",
+  "repository": "https://github.com/bryanphandhy/apexfetch-agent-tools",
+  "license": "MIT",
+  "keywords": [
+    "apify",
+    "mcp",
+    "meta-ad-library",
+    "google-ads-transparency",
+    "linkedin-ad-library",
+    "b2b-leads",
+    "email-scraper",
+    "youtube-transcript"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "apexfetch-apify": {
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,apexfetch/youtube-fast-transcripts-intel,apexfetch/meta-ad-library-winning-ads-scraper,apexfetch/b2b-website-leads-contact-enricher,apexfetch/google-ads-transparency-scraper,apexfetch/linkedin-ad-library-scraper",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "variables": {
+    "type": "object",
+    "properties": {
+      "APIFY_TOKEN": {
+        "type": "string",
+        "title": "Apify API token",
+        "description": "Create one in Apify Console under Settings -> API & Integrations ($5/mo free tier available)."
+      }
+    },
+    "required": [
+      "APIFY_TOKEN"
+    ]
+  }
+}

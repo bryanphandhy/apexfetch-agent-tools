@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "apexfetch",
+  "owner": {
+    "name": "ApexFetch Studio",
+    "url": "https://github.com/bryanphandhy"
+  },
+  "description": "ApexFetch Studio Actors on Apify, packaged for Claude Code, Cursor, Gemini CLI, and MCP agents.",
+  "plugins": [
+    {
+      "name": "apexfetch-agent-tools",
+      "source": "./",
+      "description": "Cross-platform Paid Ads Intelligence (Meta EU DSA, Google Ads Transparency, LinkedIn Ad Library), MX-verified B2B website email enrichment, and YouTube transcripts & viral outliers via Apify MCP — pay-per-event, $0 on misses.",
+      "version": "1.0.0",
+      "author": {
+        "name": "ApexFetch Studio",
+        "url": "https://github.com/bryanphandhy"
+      },
+      "homepage": "https://apify.com/apexfetch",
+      "license": "MIT",
+      "category": "data",
+      "tags": [
+        "apify",
+        "mcp",
+        "ad-intelligence",
+        "b2b-leads",
+        "email-verification",
+        "youtube-transcripts"
+      ]
+    }
+  ]
+}
