@@ -1,5 +1,7 @@
 # ApexFetch Agent Tools
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bryanphandhy-apexfetch-agent-tools-c75050ea/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bryanphandhy-apexfetch-agent-tools-c75050ea)
+
 One pinned Apify Hosted MCP server, **5 live production Actors** (more shipping weekly), packaged cleanly for **Claude Code, Cursor, Gemini CLI, `skills.sh`, and any Streamable HTTP MCP client** — so your AI agent can query live ad libraries, verify B2B emails, and transcribe YouTube videos immediately without browsing a store.
 
 Every Actor runs under **`LIMITED_PERMISSIONS`** in lightweight **256 MB** containers with **pay-per-event pricing** and **`$0` charged on misses, errors, or filtered items**. Full schemas, live benchmarks, and current pricing live at [apify.com/apexfetch](https://apify.com/apexfetch) and [bryanphandhy.github.io/apexfetch-studio](https://bryanphandhy.github.io/apexfetch-studio/).
